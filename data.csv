@@ -1,0 +1,654 @@
+OrderID,OrderDate,CustomerID,Product,Category,Region,City,Quantity,Sales,Discount,Profit
+ORD-10001,2025-04-05,C1119,Paper Ream,Office Supplies,South,Charlotte,2,36.55,0.11,7.31
+ORD-10002,2024-01-03,C1000,Stapler,Office Supplies,South,Dallas,2,57.58,0.10,10.36
+ORD-10003,2024-12-08,C1090,Laptop,Technology,West,Seattle,5,4023.08,0.17,422.42
+ORD-10004,2025-01-29,C1105,Storage Box,Office Supplies,South,Houston,4,168.53,0.15,26.97
+ORD-10005,2024-06-24,C1063,Bookshelf,Furniture,West,San Francisco,1,251.68,0.17,0.00
+ORD-10006,2024-04-08,C1032,Phone,Technology,South,Atlanta,4,1986.58,0.07,317.85
+ORD-10007,2024-06-29,C1095,Table,Furniture,West,Seattle,3,878.04,0.32,-21.95
+ORD-10008,2024-07-02,C1036,Paper Ream,Office Supplies,South,Miami,4,94.08,0.10,18.82
+ORD-10009,2024-07-09,C1052,Phone,Technology,East,New York,7,4560.84,0.00,729.74
+ORD-10010,2024-07-02,C1137,Chair,Furniture,South,Atlanta,3,533.23,0.07,34.66
+ORD-10011,2024-04-30,C1118,Desk,Furniture,West,San Francisco,5,1353.06,0.24,40.59
+ORD-10012,2024-02-09,C1110,Printer,Technology,West,Los Angeles,5,1272.81,0.18,70.00
+ORD-10013,2024-08-08,C1045,Binder,Office Supplies,Central,Minneapolis,2,25.63,0.24,4.87
+ORD-10014,2024-07-05,C1025,Desk,Furniture,East,Philadelphia,3,1123.01,0.12,84.23
+ORD-10015,2024-04-30,C1010,Bookshelf,Furniture,West,Los Angeles,7,1243.93,0.35,-43.54
+ORD-10016,2025-02-11,C1009,Printer,Technology,West,Seattle,1,276.28,0.08,15.20
+ORD-10017,2024-11-08,C1045,Bookshelf,Furniture,Central,Detroit,6,1265.87,0.30,12.66
+ORD-10018,2024-01-21,C1102,Printer,Technology,East,Baltimore,2,684.59,0.04,68.46
+ORD-10019,2024-10-28,C1093,Monitor,Technology,South,Houston,4,1108.88,0.26,105.34
+ORD-10020,2024-07-31,C1000,Mouse,Technology,West,Seattle,6,267.72,0.11,33.46
+ORD-10021,2024-05-23,C1082,Tablet,Technology,East,Baltimore,1,442.30,0.25,61.92
+ORD-10022,2024-04-13,C1057,Printer,Technology,South,Atlanta,3,579.22,0.18,57.92
+ORD-10023,2024-01-10,C1140,Tablet,Technology,East,Washington,2,980.70,0.23,137.30
+ORD-10024,2024-10-28,C1085,Mouse,Technology,West,Portland,6,277.85,0.14,34.73
+ORD-10025,2025-04-30,C1087,Cabinet,Furniture,West,San Francisco,3,679.01,0.32,-16.98
+ORD-10026,2025-04-09,C1155,Storage Box,Office Supplies,West,San Francisco,7,226.30,0.08,26.02
+ORD-10027,2025-06-15,C1133,Table,Furniture,South,Miami,1,303.21,0.14,16.68
+ORD-10028,2024-10-03,C1000,Bookshelf,Furniture,South,Dallas,3,690.84,0.10,31.09
+ORD-10029,2025-06-09,C1136,Binder,Office Supplies,South,Charlotte,2,21.24,0.22,4.04
+ORD-10030,2024-07-10,C1169,Desk,Furniture,East,Washington,7,2527.84,0.09,189.59
+ORD-10031,2024-05-21,C1130,Bookshelf,Furniture,East,Washington,1,210.04,0.25,9.45
+ORD-10032,2025-01-22,C1052,Stapler,Office Supplies,Central,Chicago,6,136.56,0.10,24.58
+ORD-10033,2024-03-27,C1081,Paper Ream,Office Supplies,Central,St. Louis,5,110.00,0.18,22.00
+ORD-10034,2024-10-18,C1021,Chair,Furniture,South,Miami,5,745.17,0.27,22.35
+ORD-10035,2025-02-27,C1160,Chair,Furniture,East,Boston,5,716.07,0.07,46.54
+ORD-10036,2024-07-12,C1054,Printer,Technology,West,Seattle,7,1634.83,0.26,32.70
+ORD-10037,2024-02-10,C1014,Table,Furniture,East,Philadelphia,7,2459.60,0.27,49.19
+ORD-10038,2024-03-27,C1098,Desk,Furniture,West,Portland,2,628.52,0.23,18.86
+ORD-10039,2024-04-15,C1156,Table,Furniture,East,Philadelphia,5,1297.40,0.29,25.95
+ORD-10040,2024-02-29,C1143,Chair,Furniture,East,Boston,2,219.69,0.31,6.59
+ORD-10041,2024-12-30,C1035,Laptop,Technology,Central,Detroit,6,6519.94,0.11,977.99
+ORD-10042,2025-06-17,C1000,Pen Set,Office Supplies,Central,Detroit,4,35.33,0.16,8.83
+ORD-10043,2024-01-28,C1147,Keyboard,Technology,West,Denver,3,235.13,0.20,31.74
+ORD-10044,2024-11-28,C1170,Mouse,Technology,Central,Cleveland,5,281.43,0.02,47.84
+ORD-10045,2024-07-20,C1164,Phone,Technology,West,San Francisco,6,4012.20,0.13,461.40
+ORD-10046,2024-06-30,C1089,Notebook,Office Supplies,Central,Minneapolis,7,94.66,0.26,17.51
+ORD-10047,2025-03-08,C1108,Printer,Technology,East,New York,3,595.66,0.12,59.57
+ORD-10048,2024-12-27,C1005,Laptop,Technology,West,San Francisco,5,4368.55,0.12,458.70
+ORD-10049,2024-03-26,C1136,Paper Ream,Office Supplies,East,Philadelphia,5,100.32,0.10,20.06
+ORD-10050,2024-01-03,C1116,Monitor,Technology,East,Baltimore,1,389.18,0.12,50.59
+ORD-10051,2025-04-12,C1037,Pen Set,Office Supplies,South,Atlanta,1,12.30,0.10,3.07
+ORD-10052,2024-03-07,C1068,Paper Ream,Office Supplies,East,Baltimore,5,133.61,0.03,26.72
+ORD-10053,2025-03-31,C1160,Stapler,Office Supplies,West,Los Angeles,2,36.29,0.20,4.90
+ORD-10054,2024-07-28,C1128,Chair,Furniture,West,Portland,1,131.79,0.33,-1.98
+ORD-10055,2024-04-22,C1170,Monitor,Technology,West,Denver,7,2207.79,0.23,187.66
+ORD-10056,2024-03-01,C1135,Paper Ream,Office Supplies,East,New York,1,20.00,0.06,4.00
+ORD-10057,2025-03-14,C1148,Table,Furniture,East,New York,1,411.65,0.14,22.64
+ORD-10058,2025-02-27,C1050,Storage Box,Office Supplies,Central,Chicago,4,118.87,0.18,19.02
+ORD-10059,2024-07-27,C1165,Chair,Furniture,West,Seattle,6,1186.19,0.13,23.72
+ORD-10060,2024-01-04,C1169,Chair,Furniture,South,Atlanta,4,847.28,0.10,55.07
+ORD-10061,2025-03-29,C1103,Laptop,Technology,West,San Francisco,4,3227.93,0.13,338.93
+ORD-10062,2024-08-25,C1112,Stapler,Office Supplies,East,Washington,2,32.52,0.22,5.85
+ORD-10063,2024-08-16,C1101,Tablet,Technology,West,Denver,3,1711.18,0.18,162.56
+ORD-10064,2025-06-29,C1104,Stapler,Office Supplies,South,Dallas,1,19.99,0.13,3.60
+ORD-10065,2024-03-21,C1047,Mouse,Technology,Central,Detroit,4,189.17,0.12,32.16
+ORD-10066,2024-09-02,C1107,Phone,Technology,West,Denver,1,551.50,0.31,44.12
+ORD-10067,2025-05-30,C1067,Storage Box,Office Supplies,East,New York,5,141.50,0.25,22.64
+ORD-10068,2024-08-03,C1117,Chair,Furniture,West,Portland,4,772.67,0.13,15.45
+ORD-10069,2025-01-26,C1065,Pen Set,Office Supplies,South,Atlanta,5,63.81,0.22,15.95
+ORD-10070,2024-12-10,C1167,Storage Box,Office Supplies,South,Houston,1,33.93,0.27,4.24
+ORD-10071,08/23/2024,C1086,Mouse,Technology,West,Seattle,4,114.65,0.34,10.32
+ORD-10072,2025-03-18,C1059,Tablet,Technology,South,Houston,6,2455.89,0.24,343.82
+ORD-10073,2024-10-12,C1104,Table,Furniture,East,New York,3,912.96,0.17,50.21
+ORD-10074,2025-03-23,C1085,Notebook,Office Supplies,East,Philadelphia,3,44.93,0.21,9.88
+ORD-10075,2024-12-08,C1172,Stapler,Office Supplies,Central,Minneapolis,1,23.16,0.09,4.17
+ORD-10076,2024-02-05,C1014,Binder,Office Supplies,South,Houston,5,81.48,0.08,15.48
+ORD-10077,2024-06-24,C1058,Desk,Furniture,South,Miami,2,655.34,0.16,49.15
+ORD-10078,2025-03-08,C1146,Storage Box,Office Supplies,Central,St. Louis,3,93.12,0.28,11.64
+ORD-10079,2025-04-22,C1109,Notebook,Office Supplies,West,San Francisco,5,86.79,0.09,15.19
+ORD-10080,2024-03-26,C1040,Cabinet,Furniture,Central,Chicago,5,1102.76,0.29,22.06
+ORD-10081,2024-03-02,C1178,Monitor,Technology,East,Philadelphia,6,1783.17,0.05,231.81
+ORD-10082,2025-05-17,C1008,Pen Set,Office Supplies,West,Denver,5,43.63,0.25,8.94
+ORD-10083,2025-03-11,C1117,Keyboard,Technology,South,Houston,3,262.50,0.04,47.25
+ORD-10084,2024-10-26,C1057,Pen Set,Office Supplies,West,Portland,7,83.78,0.23,17.17
+ORD-10085,2024-05-17,C1070,Cabinet,Furniture,West,Portland,5,1109.15,0.30,-27.73
+ORD-10086,2025-01-05,C1140,Phone,Technology,West,Seattle,6,4107.43,0.12,472.35
+ORD-10087,2025-04-01,C1057,Table,Furniture,West,Portland,6,1900.77,0.33,-47.52
+ORD-10088,2024-04-13,C1112,Cabinet,Furniture,South,Miami,6,1563.75,0.18,86.01
+ORD-10089,2025-06-15,C1011,Binder,office supplies,West,Seattle,3,36.70,0.14,5.32
+ORD-10090,2025-03-25,C1118,Cabinet,Furniture,West,Los Angeles,2,500.19,0.20,5.00
+ORD-10091,2025-01-20,C1071,Bookshelf,Furniture,South,Dallas,1,287.23,0.20,12.93
+ORD-10092,2024-07-22,C1007,Printer,Technology,West,Portland,6,1112.01,0.31,22.24
+ORD-10093,2025-01-14,C1119,Tablet,Technology,West,Seattle,1,545.22,0.25,51.80
+ORD-10094,2025-01-21,C1072,Table,Furniture,West,Denver,6,2215.90,0.26,-55.40
+ORD-10095,2024-04-05,C1013,Stapler,Office Supplies,East,Boston,4,56.84,0.28,8.24
+ORD-10096,2025-06-09,C1033,Cabinet,Furniture,West,Seattle,1,312.57,0.14,3.13
+ORD-10097,2024-12-05,C1126,Mouse,Technology,west,Seattle,5,258.68,0.10,32.34
+ORD-10098,2024-07-24,C1014,Cabinet,Furniture,West,Los Angeles,3,864.15,0.17,8.64
+ORD-10099,2024-12-20,C1095,Monitor,Technology,South,Miami,1,267.64,0.23,34.79
+ORD-10100,2024-05-19,C1122,Bookshelf,Furniture,West,Seattle,3,672.23,0.11,0.00
+ORD-10101,2025-04-02,C1153,Table,Furniture,West,San Francisco,3,853.41,0.28,-21.34
+ORD-10102,2024-01-31,C1129,Bookshelf,Furniture,East,Baltimore,7,1846.10,0.23,83.07
+ORD-10103,29-08-2024,C1120,Printer,Technology,East,Baltimore,2,450.37,0.10,45.04
+ORD-10104,2024-03-30,C1137,Bookshelf,Furniture,Central,Detroit,7,1818.52,0.06,81.83
+ORD-10105,2024-05-28,C1055,Storage Box,Office Supplies,East,Washington,6,237.11,0.03,37.94
+ORD-10106,2024-08-12,C1002,Tablet,Technology,East,New York,5,2367.83,0.04,331.50
+ORD-10107,2024-06-03,C1016,Table,Furniture,South,Miami,7,2592.37,0.15,142.58
+ORD-10108,2024-04-17,C1082,Binder,Office Supplies,West,Los Angeles,2,26.76,0.18,3.88
+ORD-10109,2025-04-22,C1069,keyboard,Technology,South,Atlanta,7,600.34,0.00,108.06
+ORD-10110,2024-05-11,C1100,Paper Ream,Office Supplies,West,Seattle,6,110.98,0.22,17.20
+ORD-10111,2025-01-15,C1077,Keyboard,Technology,South,Houston,4,318.39,0.27,46.17
+ORD-10112,2024-01-27,C1169,Tablet,Technology,Central,Chicago,2,1419.38,0.12,198.71
+ORD-10113,2025-04-29,C1110,Chair,FURNITURE,West,Seattle,6,964.56,0.26,-14.47
+ORD-10114,2024-06-06,C1028,Binder,Office Supplies,Central,Detroit,1,13.55,0.07,2.57
+ORD-10115,2024-05-05,C1019,Desk,Furniture,South,Atlanta,4,1470.74,0.08,110.31
+ORD-10116,2024-05-08,C1145,Bookshelf,Furniture,South,Charlotte,2,448.46,0.06,20.18
+ORD-10117,2024-10-04,C1163,Notebook,Office Supplies,East,Boston,7,111.80,0.07,24.60
+ORD-10118,2024-06-22,C1101,Table,Furniture,West,San Francisco,6,2131.06,0.23,21.31
+ORD-10119,2024-08-31,C1019,Storage Box,Office Supplies,West,Seattle,5,148.69,0.24,17.10
+ORD-10120,2025-02-01,C1109,Paper Ream,Office Supplies,West,Los Angeles,4,87.46,0.24,13.56
+ORD-10121,2024-10-19,C1031,Tablet,Technology,South,Charlotte,44,17610.77,0.17,2465.51
+ORD-10122,2025-03-26,C1021,Pen Set,Office Supplies,West,San Francisco,4,31.15,0.32,5.30
+ORD-10123,2024-12-03,C1144,Storage Box,Office Supplies,East,New York,6,260.70,0.06,41.71
+ORD-10124,2024-01-31,C1130,Phone,Technology,South,Miami,1,627.98,0.20,100.48
+ORD-10125,2025-05-16,C1034,Mouse,Technology,Central,Minneapolis,2,79.23,0.14,13.47
+ORD-10126,2025-01-28,C1178,Desk,Furniture,West,San Francisco,2,762.87,0.17,22.89
+ORD-10127,2025-06-08,C1105,Keyboard,Technology,Central,Minneapolis,3,$245.36,0.08,$44.17
+ORD-10128,2025-01-14,C1169,Tablet,Technology,East,Washington,3,2101.81,0.03,294.25
+ORD-10129,2024-01-12,C1107,Binder,Office Supplies,Central,Cleveland,2,34.88,0.11,6.63
+ORD-10130,2024-10-18,C1123,Laptop,Technology,West,Seattle,6,5221.24,0.16,548.23
+ORD-10131,2024-01-21,C1119,Paper Ream,Office Supplies,EAST,Philadelphia,5,113.17,0.18,22.63
+ORD-10132,2025-04-14,C1092,Monitor,Technology,East,Boston,7,1866.14,0.11,242.60
+ORD-10133,2025-04-15,C1115,Laptop,Technology,West,Seattle,2,1136.66,0.33,79.57
+ORD-10134,2024-09-08,C1009,Phone,Technology,Central,Minneapolis,4,1895.18,0.16,303.23
+ORD-10135,2025-06-03,C1044,Notebook,Office Supplies,East,New York,5,69.93,0.18,15.38
+ORD-10136,2025-03-09,C1111,Binder,Office Supplies,West,San Francisco,4,65.82,0.08,9.54
+ORD-10137,2025-06-11,C1100,Laptop,Technology,Central,St. Louis,6,5560.68,3%,834.10
+ORD-10138,2025-04-12,C1130,Desk,Furniture,Central,Minneapolis,7,1978.71,0.32,79.15
+ORD-10139,2024-12-20,C1052,Laptop,Technology,South,Houston,5,4610.19,0.12,
+ORD-10140,2024-09-02,C1124,Phone,Technology,East,Boston,4,1963.36,0.15,314.14
+ORD-10141,2025-01-06,C1091,Printer,Technology,South,Dallas,7,1703.83,0.22,170.38
+ORD-10142,07/23/2024,C1108,Phone,Technology,Central,Detroit,7,4368.72,0.08,699.00
+ORD-10143,2024-06-29,C1084,Table,Furniture,East,Baltimore,4,1361.08,0.25,74.86
+ORD-10144,2025-01-26,C1087,Monitor,Technology,West,Portland,6,931.86,0.65,46.59
+ORD-10145,2024-07-20,C1056,Mouse,Technology,Central,St. Louis,7,328.88,0.03,55.91
+ORD-10146,2024-11-26,C1174,Laptop,Technology,West,Denver,3,3433.56,0.10,360.52
+ORD-10147,2024-06-04,C1063,Mouse,Technology,West,Seattle,6,166.37,0.34,14.97
+ORD-10148,2024-06-21,C1041,Keyboard,Technology,South,Houston,1,62.17,0.20,11.19
+ORD-10149,2024-05-30,C1091,Pen Set,Office Supplies,South,Dallas,6,67.69,0.03,16.92
+ORD-10150,2024-04-22,C1091,Storage Box,Office Supplies,South,Atlanta,5,182.87,0.06,29.26
+ORD-10151,2025-05-12,C1008,Stapler,Office Supplies,East,Philadelphia,,19.41,0.17,3.49
+ORD-10152,2024-08-02,C1169,Pen Set,Office Supplies,East,Baltimore,3,26.65,0.14,6.66
+ORD-10153,2024-05-09,C1100,Keyboard,Technology,East,Philadelphia,2,130.76,0.25,23.54
+ORD-10154,2024-11-14,C1015,Stapler,Office Supplies,West,Denver,1,22.02,0.15,2.97
+ORD-10155,2025-01-09,C1067,Phone,Technology,Central,Detroit,2,1325.54,0.21,212.09
+ORD-10156,2024-02-07,C1118,Mouse,Technology,East,Washington,6,298.16,0.05,50.69
+ORD-10157,2024-04-19,C1008,Paper Ream, Office Supplies,South,Charlotte,2,45.45,0.19,9.09
+ORD-10158,2025-01-26,C1003,Chair,Furniture,East,Boston,5,760.72,0.22,49.45
+ORD-10159,2024-06-29,C1080,Cabinet,Furniture,West,Los Angeles,3,608.30,0.31,-15.21
+ORD-10160,2024-10-05,C1170,Monitor,Technology,East,Philadelphia,4,6374.87,0.05,828.73
+ORD-10161,2024-01-28,C1154,Chair,Furniture,South,Charlotte,4,711.84,0.20,46.27
+ORD-10162,2024-05-08,C1014,Binder,Office Supplies,South,Dallas,2,24.16,0.07,4.59
+ORD-10163,2024-01-22,C1157,Laptop,Technology,West,Los Angeles,5,,0.29,303.50
+ORD-10164,2024-10-25,C1101,Storage Box,Office Supplies,East,Washington,5,160.64,0.22,25.70
+ORD-10165,2025-03-24,C1146,Stapler,Office Supplies,East,Boston,4,90.00,0.04,16.20
+ORD-10166,2025-06-24,C1070,Table,Furniture,South,Houston,4,1334.43,0.31,26.69
+ORD-10167,2025-04-10,,Pen Set,Office Supplies,West,Los Angeles,7,55.21,0.31,9.39
+ORD-10168,2024-09-17,C1030,Printer,Technology,West,Seattle,5,1212.53,0.24,66.69
+ORD-10169,2024-05-22,C1091,Printer,Technology,West,Denver,3,850.88,0.12,46.80
+ORD-10170,2025-02-07,C1164,Monitor,Technology,Central,Cleveland,2,540.22,0.07,70.23
+ORD-10171,2024-01-28,C1143,Binder,Office Supplies,West,Seattle,7,88.01,0.32,9.68
+ORD-10172,2024-07-19,C1077,Chair,Furniture,West,Los Angeles,2,209.92,0.37,-3.15
+ORD-10173,2024-05-15,C1141,Desk,Furniture, West ,San Francisco,1,339.62,0.12,10.19
+ORD-10174,2024-11-15,C1151,Storage Box,Office Supplies,South,Atlanta,3,102.50,0.12,16.40
+ORD-10175,2024-06-29,C1068,Printer,Technology,South,Atlanta,6,1545.15,0.17,154.52
+ORD-10176,2024-10-12,C1018,Table,Furniture,West,Denver,1,297.34,0.29,-7.43
+ORD-10177,2024-06-30,C1016,Tablet,Technology,Central,Cleveland,7,3244.86,0.27,340.71
+ORD-10178,2024-08-27,C1103,Chair,furniture,West,San Francisco,4,602.76,0.13,12.06
+ORD-10179,2024-01-01,C1053,Desk,Furniture,Central,Detroit,3,1169.34,0.18,87.70
+ORD-10180,2024-07-13,C1087,Laptop,Technology,Central,Minneapolis,5,3626.52,0.12,543.98
+ORD-10181,2024-07-08,C1155,Phone,Technology,East,,7,4505.40,0.02,720.86
+ORD-10182,2025-03-07,C1022,Stapler,Office Supplies,South,Atlanta,4,69.35,0.12,12.48
+ORD-10183,2024-03-02,C1011,Storage Box,Office Supplies,Central,Minneapolis,5,155.50,0.20,24.88
+ORD-10184,2024-07-02,C1148,Table,Furniture,West,Denver,1,320.80,0.22,3.21
+ORD-10185,2024-04-11,C1067,Table,Furniture,East,Boston,1,373.67,0.10,20.55
+ORD-10186,2024-02-22,C1037,Storage Box,Office Supplies,West,Seattle,6,138.27,0.33,11.06
+ORD-10187,2024-08-31,C1064,Chair,Furniture,Central,Chicago,4,676.11,0.12,43.95
+ORD-10188,2024-08-25,C1076,Keyboard,Technology,West,Denver,5,403.54,0.13,54.48
+ORD-10189,2024-12-30,C1165,Chair,Furniture,West,Portland,7,1237.30,0.22,24.75
+ORD-10190,2024-09-21,C1058,Desk,Furniture,East,Boston,1,297.27,0.21,22.29
+ORD-10191,2025-02-15,C1149,Notebook,Office Supplies,West,Seattle,1,12.92,0.26,1.81
+ORD-10192,2024-02-27,C1062,Table,Furniture,South,Miami,2,629.80,0.28,12.60
+ORD-10193,2025-02-23,C1048,Storage Box,Office Supplies,East,Philadelphia,3,76.86,0.23,12.30
+ORD-10194,2024-04-24,C1054,Keyboard,Technology,south,Houston,6,555.49,0.01,99.99
+ORD-10195,2024-09-09,C1002,Chair,Furniture,West,Seattle,4,555.58,0.21,11.11
+ORD-10196,2024-08-12,C1020,Notebook,Office Supplies,West,Denver,3,47.74,0.28,6.68
+ORD-10197,2025-04-05,C1106,Paper Ream,Office Supplies,West,Portland,5,104.13,0.24,16.14
+ORD-10198,2024-12-04,C1167,Paper Ream,Office Supplies,East,Boston,2,55.17,0.21,11.03
+ORD-10199,2025-06-09,C1091,Paper Ream,Office Supplies,East,Baltimore,5,112.38,0.17,22.48
+ORD-10200,2025-03-06,C1063,Tablet,Technology,Central,St. Louis,6,2803.85,0.04,392.54
+ORD-10201,2025-05-30,C1174,Printer,Technology,East,New York,3,642.14,0.05,64.21
+ORD-10202,2025-04-23,C1050,Bookshelf,Furniture,South,Dallas,3,535.68,0.23,24.11
+ORD-10203,2024-07-28,C1127,Desk,Furniture,West,San Francisco,2,549.64,0.24,16.49
+ORD-10204,2025-05-29,C1133,Phone,Technology,East,Boston,7,4037.16,0.21,645.95
+ORD-10205,2024-01-02,C1077,Bookshelf,Furniture,West,Seattle,4,919.83,0.31,-32.19
+ORD-10206,15-12-2024,C1130,Paper Ream,Office Supplies,West,Los Angeles,6,152.33,0.34,18.28
+ORD-10207,2025-04-07,C1107,Laptop,Technology,South,Miami,6,4557.15,0.04,683.57
+ORD-10208,2024-09-14,C1168,Tablet,Technology,West,Los Angeles,2,801.73,0.31,48.10
+ORD-10209,2024-10-07,C1148,Chair,Furniture,Central,Chicago,4,458.61,0.27,13.76
+ORD-10210,2024-04-01,C1088,Binder,Office Supplies,East,Washington,2,20.03,0.22,3.81
+ORD-10211,2024-11-16,C1103,Table,Furniture,West,San Francisco,6,2139.03,0.25,21.39
+ORD-10212,2024-05-06,C1004,Laptop,Technology,South,Miami,4,2562.98,0.22,384.45
+ORD-10213,02/17/2024,C1017,Phone,Technology,Central,Detroit,5,2308.63,0.19,369.38
+ORD-10214,2024-04-08,C1039,Keyboard,Technology,West,San Francisco,7,355.28,0.34,35.53
+ORD-10215,2024-03-26,C1042,Storage Box,Office Supplies,East,Baltimore,6,194.30,0.24,31.09
+ORD-10216,2024-02-12,C1147,Desk,Furniture,Central,Minneapolis,3,1103.63,0.09,82.77
+ORD-10217,2024-07-19,C1013,Chair,Furniture,West,Seattle,1,168.72,0.25,3.37
+ORD-10218,2024-01-19,C1130,chair,Furniture,South,Houston,7,1465.05,0.12,95.23
+ORD-10219,2024-11-10,C1143,Paper Ream,Office Supplies,South,Charlotte,4,107.17,0.04,21.43
+ORD-10220,2025-03-27,C1115,Keyboard,Technology,West,Los Angeles,7,411.45,0.28,41.15
+ORD-10221,2024-03-03,C1076,Printer,Technology,West,Denver,7,1703.29,0.16,93.68
+ORD-10222,2024-04-10,C1179,Paper Ream,Office Supplies,East,New York,7,129.13,0.17,25.83
+ORD-10223,2025-04-07,C1103,Pen Set,Office Supplies,South,Houston,6,54.12,0.22,13.53
+ORD-10224,2025-04-19,C1177,Table,Furniture,South,Atlanta,2,798.74,0.06,43.93
+ORD-10225,2025-02-16,C1077,Pen Set,Office Supplies,West,Los Angeles,1,11.40,0.19,2.34
+ORD-10226,2025-03-19,C1093,Bookshelf,FURNITURE,West,Portland,6,1034.30,0.26,-36.20
+ORD-10227,2025-06-12,C1023,Monitor,Technology,Central,Chicago,6,1861.78,0.08,242.03
+ORD-10228,2024-05-03,C1052,Pen Set,Office Supplies,Central,St. Louis,3,28.79,0.25,7.20
+ORD-10229,2025-05-17,C1177,Bookshelf,Furniture,South,Miami,5,981.36,0.20,44.16
+ORD-10230,2024-07-16,C1105,Printer,Technology,West,Portland,7,1550.12,0.27,31.00
+ORD-10231,2024-08-29,C1152,Storage Box,Office Supplies,East,Boston,1,37.51,0.05,6.00
+ORD-10232,2024-07-23,C1124,Stapler,Office Supplies,West,Los Angeles,1,19.02,0.25,2.57
+ORD-10233,2024-01-31,C1158,Paper Ream,Office Supplies,East,Boston,2,67.86,0.03,13.57
+ORD-10234,2024-08-05,C1119,Desk,Furniture,East,Washington,7,2230.31,0.26,89.21
+ORD-10235,2024-05-01,C1037,Table,Furniture,West,Denver,5,1810.68,0.28,-45.27
+ORD-10236,2025-01-20,C1170,Mouse,Technology,West,Denver,5,232.64,0.16,29.08
+ORD-10237,2024-06-13,C1074,Tablet,Technology,East,New York,2,847.85,0.19,118.70
+ORD-10238,2024-03-15,C1146,Chair,Furniture,East,Washington,1,159.10,0.21,10.34
+ORD-10239,2025-03-29,C1073,Laptop,Technology,East,Washington,1,680.41,0.27,78.25
+ORD-10240,2024-10-09,C1007,Chair,Furniture,East,Baltimore,2,306.81,0.09,19.94
+ORD-10241,2024-07-12,C1179,Notebook,Office Supplies,Central,Cleveland,7,95.16,0.12,20.94
+ORD-10242,2025-06-16,C1122,Tablet,Technology,West,San Francisco,47,16396.65,0.32,983.80
+ORD-10243,2025-02-07,C1009,Mouse,Technology,East,Baltimore,1,41.14,0.02,6.99
+ORD-10244,2025-02-22,C1032,Cabinet,Furniture,Central,Detroit,6,1427.23,0.09,78.50
+ORD-10245,2025-03-18,C1021,Notebook,Office Supplies,West,Portland,3,54.41,0.09,9.52
+ORD-10246,2024-09-25,C1018,Notebook,Office Supplies,Central,Cleveland,5,94.67,0.09,20.83
+ORD-10247,2025-01-24,C1101,Binder,Office Supplies,West,Seattle,4,79.24,0.14,11.49
+ORD-10248,2024-12-22,C1125,Mouse,Technology,South,Dallas,6,274.37,0.17,46.64
+ORD-10249,2025-01-10,C1136,Paper Ream,Office Supplies,West,Los Angeles,1,33.58,0.10,5.20
+ORD-10250,2025-04-29,C1030,Cabinet,Furniture,Central,Detroit,4,755.27,0.27,15.11
+ORD-10251,2024-07-05,C1111,Monitor,Technology,West,Denver,1,304.97,0.13,25.92
+ORD-10252,2024-02-28,C1158,Desk,Furniture,South,Miami,4,1045.26,0.27,41.81
+ORD-10253,2024-03-13,C1176,Storage Box,Office Supplies,East,New York,1,30.90,0.01,4.94
+ORD-10254,2024-05-16,C1174,Laptop,Technology,East,Boston,2,"$1,020.05",0.27,$117.31
+ORD-10255,2024-04-07,C1028,Bookshelf,Furniture,East,New York,6,1362.34,0.16,61.31
+ORD-10256,2024-03-15,C1164,Chair,Furniture,West,San Francisco,6,827.21,0.27,-12.41
+ORD-10257,2024-05-09,C1064,Desk,Furniture,West,Portland,6,2108.14,0.15,63.24
+ORD-10258,2024-11-25,C1175,Binder,Office Supplies,South,Charlotte,3,40.89,0.22,7.77
+ORD-10259,2024-05-08,C1129,Monitor,Technology,South,Charlotte,5,1164.11,0.16,151.33
+ORD-10260,2024-09-02,C1046,Laptop,Technology,Central,Cleveland,6,4758.26,0.18,713.74
+ORD-10261,2024-01-17,C1094,Stapler,Office Supplies,West,Portland,4,105.53,0.24,14.25
+ORD-10262,2025-04-09,C1084,Printer,Technology,EAST,Washington,4,910.14,0.25,91.01
+ORD-10263,2024-01-24,C1126,Paper Ream,Office Supplies,West,Los Angeles,6,189.65,0.14,29.40
+ORD-10264,2024-07-07,C1132,Tablet,Technology,Central,Cleveland,4,1629.15,0.22,228.08
+ORD-10265,2024-08-30,C1040,Desk,Furniture,West,Denver,6,2058.13,0.21,61.74
+ORD-10266,2025-03-07,C1022,Bookshelf,Furniture,South,Miami,3,615.89,0.26,6.16
+ORD-10267,2024-05-09,C1064,Binder,office supplies,West,Portland,5,67.75,0.12,9.82
+ORD-10268,2024-11-21,C1158,Chair,Furniture,South,Atlanta,6,1097.48,0.10,71.34
+ORD-10269,2024-10-04,C1082,Phone,Technology,West,Los Angeles,7,3627.37,0.29,290.19
+ORD-10270,2024-05-17,C1066,Binder,Office Supplies,West,Los Angeles,5,84.90,0.07,12.31
+ORD-10271,2024-12-08,C1128,Table,Furniture,Central,Chicago,4,1890.90,0.19,104.00
+ORD-10272,2024-12-16,C1110,Desk,Furniture,West,Portland,2,731.17,0.33,-3.66
+ORD-10273,2024-04-01,C1109,Phone,Technology,East,Baltimore,6,3484.23,0.01,557.48
+ORD-10274,2024-03-25,C1177,Printer,Technology,West,Los Angeles,3,664.46,8%,36.55
+ORD-10275,2024-11-18,C1058,Desk,Furniture,South,Houston,4,1197.44,0.24,89.81
+ORD-10276,2024-12-27,C1015,Desk,Furniture,South,Dallas,5,1953.07,0.22,146.48
+ORD-10277,2025-04-03,C1110,Bookshelf,Furniture,East,Washington,7,1434.89,0.27,14.35
+ORD-10278,2024-06-25,C1087,Pen Set,Office Supplies,East,Baltimore,1,8.33,0.20,
+ORD-10279,2025-04-02,C1079,Monitor,Technology,West,Denver,6,1877.71,0.12,159.61
+ORD-10280,2024-07-03,C1074,Mouse,Technology,Central,Detroit,4,131.98,0.17,22.44
+ORD-10281,2024-12-14,C1170,Table,Furniture,Central,Cleveland,4,1494.80,0.21,82.21
+ORD-10282,2024-12-24,C1171,Phone,Technology,West,San Francisco,1,621.35,0.31,49.71
+ORD-10283,2024-08-05,C1132,Phone,Technology,Central,Cleveland,1,454.44,0.23,72.71
+ORD-10284,01/05/2024,C1115,Chair,Furniture,Central,St. Louis,2,390.20,0.27,11.71
+ORD-10285,2024-06-23,C1167,Printer,Technology,West,Portland,4,984.36,0.19,54.14
+ORD-10286,2024-09-16,C1109,Desk,Furniture,South,Dallas,6,1300.39,0.30,52.02
+ORD-10287,2024-03-26,C1056,Tablet,Technology,West,Seattle,5,2391.20,0.28,143.47
+ORD-10288,2025-05-20,C1102,Pen Set,Office Supplies,South,Charlotte,2,9.48,0.65,2.04
+ORD-10289,2024-06-21,C1147,Stapler,Office Supplies,West,San Francisco,3,47.45,0.28,4.74
+ORD-10290,2024-09-24,C1177,Chair,Furniture,South,Dallas,2,268.95,0.21,17.48
+ORD-10291,2025-06-19,C1101,Bookshelf,Furniture,east,New York,7,1437.41,0.16,64.68
+ORD-10292,2024-09-18,C1015,Notebook,Office Supplies,Central,Minneapolis,7,107.30,0.07,23.61
+ORD-10293,2024-05-06,C1004,Binder,Office Supplies,Central,Minneapolis,6,75.39,0.19,14.32
+ORD-10294,2024-08-10,C1123,Bookshelf,Furniture,West,Portland,4,744.73,0.39,-26.07
+ORD-10295,2024-12-04,C1053,Laptop,Technology,West,Los Angeles,6,6611.85,0.12,694.24
+ORD-10296,2024-01-25,C1092,Table,Furniture,Central,Detroit,1,548.40,0.05,30.16
+ORD-10297,2024-06-04,C1090,Table,Furniture,South,Charlotte,5,1703.55,0.09,93.69
+ORD-10298,2024-03-30,C1010,Pen Set,Office Supplies,South,Dallas,6,61.94,0.02,15.48
+ORD-10299,2024-06-15,C1129,Paper Ream,Office Supplies,South,Charlotte,4,76.91,0.12,15.38
+ORD-10300,2024-06-16,C1146,Paper Ream,Office Supplies,West,Portland,5,124.13,0.20,19.24
+ORD-10301,2024-07-30,C1063,Cabinet,Furniture,Central,St. Louis,7,1399.81,0.30,28.00
+ORD-10302,2024-08-02,C1177,Printer,Technology,East,Washington,,278.45,0.02,27.84
+ORD-10303,2024-12-03,C1038,Tablet,Technology,Central,Chicago,1,666.33,0.10,93.29
+ORD-10304,2024-03-19,C1076,Chair,Furniture,Central,Chicago,7,978.36,0.29,29.35
+ORD-10305,2025-06-13,C1036,Keyboard,Technology,East,Philadelphia,1,78.14,0.13,14.07
+ORD-10306,2024-02-27,C1078,Monitor,Technology,South,Houston,2,482.62,0.22,62.74
+ORD-10307,2024-06-07,C1174,Mouse,Technology,South,Charlotte,7,317.85,0.12,54.04
+ORD-10308,2024-05-31,C1052,Notebook,Office Supplies,East,Philadelphia,4,73.77,0.11,16.23
+ORD-10309,29-04-2025,C1072,Desk,Furniture,East,New York,1,305.94,0.24,22.95
+ORD-10310,2025-06-11,C1084,Desk,Furniture,West,Denver,1,266.47,0.29,-1.33
+ORD-10311,2024-12-22,C1110,Storage Box,Office Supplies,West,Portland,6,215.50,0.33,17.24
+ORD-10312,2024-05-17,C1169,Table,Furniture,West,Denver,2,730.51,0.26,-18.26
+ORD-10313,2025-02-16,C1099,Storage Box,Office Supplies,West,Los Angeles,3,105.32,0.19,12.11
+ORD-10314,2024-01-27,C1060,Stapler, Office Supplies,South,Charlotte,3,64.50,0.10,11.61
+ORD-10315,2024-01-14,C1030,Chair,Furniture,West,Seattle,1,161.75,0.24,3.23
+ORD-10316,2025-01-01,C1027,Laptop,Technology,Central,St. Louis,3,2411.03,0.22,361.65
+ORD-10317,2025-01-22,C1047,Paper Ream,Office Supplies,West,Los Angeles,7,216.66,0.20,33.58
+ORD-10318,2024-06-27,C1153,Notebook,Office Supplies,West,Denver,1,11.84,0.30,1.66
+ORD-10319,2024-10-25,C1037,Tablet,Technology,East,Washington,2,1110.24,0.01,155.43
+ORD-10320,2025-05-28,C1112,Bookshelf,Furniture,East,Philadelphia,1,915.33,0.15,41.19
+ORD-10321,2024-03-05,C1104,Desk,Furniture,South,Atlanta,3,899.18,0.06,67.44
+ORD-10322,2025-05-08,C1085,Chair,Furniture,West,Los Angeles,1,139.99,0.32,-2.10
+ORD-10323,2024-04-28,C1071,Monitor,Technology,West,San Francisco,3,926.22,0.20,78.73
+ORD-10324,2024-05-28,C1101,Keyboard,Technology,East,Philadelphia,1,70.67,0.09,12.72
+ORD-10325,2024-02-21,C1099,Bookshelf,Furniture,West,Seattle,7,1877.80,0.17,0.00
+ORD-10326,2024-09-27,C1060,Monitor,Technology,Central,Minneapolis,1,,0.02,47.44
+ORD-10327,2024-06-05,C1053,keyboard,Technology,West,San Francisco,5,461.69,0.07,62.33
+ORD-10328,2024-12-28,C1066,Binder,Office Supplies,West,Portland,6,95.04,0.18,13.78
+ORD-10329,2025-01-28,C1031,Keyboard,Technology,Central,Cleveland,6,520.76,0.27,75.51
+ORD-10330,2024-11-20,C1005,Paper Ream,Office Supplies,West,San Francisco,4,100.90,0.12,15.64
+ORD-10331,2025-03-25,C1171,Stapler,Office Supplies,East,Philadelphia,1,17.13,0.23,3.08
+ORD-10332,2024-05-18,C1027,Laptop,Technology,South,Charlotte,4,2192.78,0.26,252.17
+ORD-10333,2024-05-23,C1058,Mouse,Technology,East,Philadelphia,7,214.75,0.27,28.99
+ORD-10334,2024-10-27,,Desk,Furniture,Central,Chicago,5,1149.43,0.30,45.98
+ORD-10335,2024-08-16,C1041,Notebook,Office Supplies,East,Philadelphia,3,38.96,0.18,8.57
+ORD-10336,2025-06-07,C1046,Printer,Technology,Central,Minneapolis,3,735.75,0.16,73.57
+ORD-10337,2025-02-26,C1176,Storage Box,Office Supplies,Central,Detroit,3,105.36,0.00,16.86
+ORD-10338,2025-06-24,C1157,Phone,Technology,Central,Cleveland,2,1299.97,0.02,208.00
+ORD-10339,2024-05-02,C1105,Laptop,TECHNOLOGY,Central,Cleveland,1,791.05,0.01,118.66
+ORD-10340,2024-07-08,C1004,Bookshelf,Furniture,East,Washington,7,1765.80,0.15,79.46
+ORD-10341,2024-10-09,C1020,Table,Furniture,West,Denver,5,1902.66,0.25,19.03
+ORD-10342,2024-02-21,C1064,Cabinet,Furniture,South,Houston,2,377.79,0.31,7.56
+ORD-10343,2024-04-14,C1104,Laptop,Technology,West,Seattle,6,4913.60,0.14,515.93
+ORD-10344,2025-05-04,C1047,Cabinet,Furniture,East,Philadelphia,5,1003.42,0.32,20.07
+ORD-10345,2024-06-04,C1073,Laptop,Technology,South,Houston,4,2997.51,0.08,449.63
+ORD-10346,2025-06-02,C1168,Storage Box,Office Supplies, Central ,Detroit,2,68.16,0.10,10.90
+ORD-10347,2024-05-06,C1165,Storage Box,Office Supplies,South,Miami,7,201.32,0.09,32.21
+ORD-10348,2024-10-13,C1042,Keyboard,Technology,East,Boston,2,145.21,0.01,26.14
+ORD-10349,2024-05-28,C1110,Bookshelf,Furniture,East,Baltimore,4,972.92,0.08,43.78
+ORD-10350,2025-05-04,C1177,Mouse,Technology,East,Baltimore,3,86.48,0.27,11.67
+ORD-10351,2024-05-14,C1025,Pen Set,Office Supplies,East,Washington,5,43.45,0.18,10.86
+ORD-10352,2025-06-07,C1026,Pen Set,Office Supplies,West,Los Angeles,6,46.90,0.32,7.97
+ORD-10353,2024-12-28,C1089,Stapler,Office Supplies,East,New York,4,108.53,0.16,19.53
+ORD-10354,2024-03-27,C1068,Keyboard,Technology,Central,Chicago,3,204.52,0.23,36.81
+ORD-10355,03/24/2024,C1109,Notebook,Office Supplies,West,San Francisco,5,94.80,0.14,16.59
+ORD-10356,2025-03-16,C1008,Binder,office supplies,South,Miami,1,14.69,0.08,2.79
+ORD-10357,2024-02-13,C1171,Chair,Furniture,South,Atlanta,5,764.39,0.20,49.69
+ORD-10358,2024-09-04,C1169,Laptop,Technology,South,Miami,6,4335.52,0.21,650.33
+ORD-10359,2024-01-13,C1075,Keyboard,Technology,West,Denver,3,262.63,0.30,26.26
+ORD-10360,2024-09-13,C1137,Stapler,Office Supplies,West,Los Angeles,6,101.28,0.20,13.67
+ORD-10361,2024-08-16,C1176,Desk,Furniture,West,San Francisco,5,1664.72,0.24,49.94
+ORD-10362,2024-07-13,C1179,Phone,Technology,West,,6,2836.49,0.20,326.20
+ORD-10363,2024-02-11,C1035,Notebook,Office Supplies,Central,Detroit,42,830.13,0.02,182.63
+ORD-10364,2024-08-09,C1169,Binder,Office Supplies,West,Denver,1,11.69,0.18,1.69
+ORD-10365,2025-03-13,C1072,Paper Ream,Office Supplies,South,Atlanta,3,71.84,0.11,14.37
+ORD-10366,2025-06-01,C1115,Mouse,Technology,South,Miami,1,35.11,0.19,5.97
+ORD-10367,2024-08-04,C1010,Phone,Technology,South,Miami,4,2491.27,0.02,398.60
+ORD-10368,2025-04-24,C1145,Paper Ream,Office Supplies,East,Washington,5,116.02,0.15,23.20
+ORD-10369,2024-12-04,C1118,Storage Box,Office Supplies,West,Seattle,6,245.44,0.16,28.23
+ORD-10370,2024-06-17,C1079,Storage Box,Office Supplies,West,San Francisco,1,37.46,0.13,4.31
+ORD-10371,2024-09-21,C1065,Stapler,Office Supplies,East,Baltimore,4,89.49,0.13,16.11
+ORD-10372,2024-09-18,C1051,Paper Ream,Office Supplies,West,Portland,2,39.73,0.17,6.16
+ORD-10373,2025-06-11,C1099,Phone,Technology,Central,Chicago,5,2520.18,0.22,403.23
+ORD-10374,2024-09-15,C1021,Table,Furniture,West,San Francisco,7,2129.32,0.29,-53.23
+ORD-10375,2024-04-20,C1149,Tablet,Technology,West,San Francisco,5,2162.87,0.31,129.77
+ORD-10376,2024-06-11,C1056,Chair,Furniture,South,Miami,1,145.89,0.28,4.38
+ORD-10377,2024-09-18,C1171,Stapler,Office Supplies,South,Houston,5,93.81,0.03,16.89
+ORD-10378,2024-10-27,C1114,Desk,Furniture,Central,Chicago,7,2313.32,0.15,173.50
+ORD-10379,2024-06-09,C1105,Monitor,Technology,East,Washington,3,799.01,0.16,103.87
+ORD-10380,2025-01-01,C1111,Keyboard,Technology,South,Dallas,2,170.71,0.11,30.73
+ORD-10381,2024-08-03,C1123,Storage Box,Office Supplies,Central,St. Louis,3,$86.51,0.20,$13.84
+ORD-10382,2025-02-21,C1112,Chair,Furniture,South,Houston,4,676.33,0.07,43.96
+ORD-10383,2025-05-04,C1003,Pen Set,Office Supplies,West,Portland,1,13.90,0.10,2.85
+ORD-10384,2024-02-23,C1074,Desk,Furniture,South,Houston,3,966.92,0.09,72.52
+ORD-10385,2024-08-30,C1173,Mouse,Technology,East,Philadelphia,7,323.81,0.07,55.05
+ORD-10386,2024-10-13,C1046,Monitor,Technology,Central,Minneapolis,5,1412.40,0.15,183.61
+ORD-10387,2025-01-12,C1109,Phone,Technology,South,Houston,3,2185.72,0.10,349.71
+ORD-10388,2025-06-11,C1135,Keyboard,Technology,south,Miami,3,216.88,0.21,39.04
+ORD-10389,2024-03-28,C1151,Storage Box,Office Supplies,Central,Cleveland,7,197.76,0.11,31.64
+ORD-10390,2025-03-31,C1009,Chair,Furniture,West,Seattle,7,1013.94,0.22,20.28
+ORD-10391,2024-12-20,C1123,Paper Ream,Office Supplies,Central,St. Louis,5,158.48,0.06,31.70
+ORD-10392,2024-11-27,C1061,Stapler,Office Supplies,West,Portland,7,154.51,0.33,15.45
+ORD-10393,2024-10-21,C1095,Printer,Technology,EAST,Washington,3,663.39,0.11,66.34
+ORD-10394,2024-02-02,C1028,Printer,Technology,Central,Minneapolis,2,448.18,0.04,44.82
+ORD-10395,2025-02-21,C1014,Phone,Technology,East,Washington,4,2127.23,0.13,340.36
+ORD-10396,2025-01-07,C1109,Chair,Furniture,West,Los Angeles,1,213.29,0.17,4.27
+ORD-10397,2024-11-06,C1066,Keyboard,Technology,East,New York,4,326.67,0.05,58.80
+ORD-10398,2025-01-22,C1116,Monitor,Technology,West,Los Angeles,7,2969.91,0.15,252.44
+ORD-10399,2024-12-25,C1023,Printer,Technology,South,Atlanta,3,782.70,0.25,78.27
+ORD-10400,2024-02-03,C1002,Cabinet,Furniture,Central,Chicago,4,907.64,0.17,49.92
+ORD-10401,2024-01-16,C1097,Keyboard,Technology,Central,Detroit,6,584.22,0.18,105.16
+ORD-10402,2024-02-21,C1172,Pen Set,Office Supplies,West,Seattle,1,9.28,0.34,1.58
+ORD-10403,2025-04-11,C1040,Stapler,Office Supplies,East,Washington,7,134.58,0.17,24.22
+ORD-10404,2024-03-13,C1127,Keyboard,Technology,West,Los Angeles,4,242.26,0.23,32.71
+ORD-10405,2024-08-14,C1116,Mouse,Technology,South,Atlanta,1,42.08,0.05,7.15
+ORD-10406,2024-10-24,C1073,Pen Set,Office Supplies,South,Dallas,2,17.10,0.22,4.27
+ORD-10407,2025-04-08,C1152,Laptop,Technology,Central,Chicago,3,2062.90,0.22,309.44
+ORD-10408,2025-03-26,C1152,Paper Ream,Office Supplies,West,Portland,4,74.95,0.29,8.99
+ORD-10409,2024-03-28,C1090,Printer,Technology,South,Houston,2,488.65,0.12,48.87
+ORD-10410,2024-05-28,C1169,Laptop,Technology,West,Los Angeles,5,4091.05,0.09,429.56
+ORD-10411,2025-01-03,C1033,Chair,Furniture,South,Charlotte,1,141.91,31%,4.26
+ORD-10412,22-01-2024,C1055,Storage Box,Office Supplies,East,Philadelphia,5,200.36,0.24,32.06
+ORD-10413,2025-01-01,C1124,Table,Furniture,West,Portland,4,1951.77,0.21,19.52
+ORD-10414,2024-04-15,C1065,Keyboard,Technology,East,New York,1,84.12,0.10,15.14
+ORD-10415,2025-06-20,C1050,Table,Furniture,South,Atlanta,6,2520.52,0.13,138.63
+ORD-10416,2025-06-21,C1119,Tablet,Technology,Central,Detroit,4,2136.66,0.17,299.13
+ORD-10417,2024-08-20,C1089,Table,Furniture,Central,St. Louis,5,1584.86,0.31,
+ORD-10418,2025-01-11,C1097,Phone,Technology,East,Philadelphia,1,657.40,0.13,105.18
+ORD-10419,2024-08-30,C1139,Laptop,Technology,West,Denver,1,630.71,0.20,66.22
+ORD-10420,2024-06-13,C1064,Laptop,Technology,East,Philadelphia,6,4776.36,0.02,716.45
+ORD-10421,2024-04-20,C1030,Monitor,Technology,Central,Chicago,5,1254.92,0.24,163.14
+ORD-10422,2024-09-05,C1096,Notebook,Office Supplies,East,Philadelphia,1,15.56,0.13,3.42
+ORD-10423,2024-05-09,C1075,Table,Furniture,Central,Chicago,1,442.59,0.10,24.34
+ORD-10424,2025-05-02,C1004,Notebook,Office Supplies,East,Baltimore,6,98.42,0.10,21.65
+ORD-10425,2024-01-06,C1084,Pen Set,Office Supplies,West,Los Angeles,3,36.64,0.26,6.23
+ORD-10426,07/25/2024,C1107,Laptop,Technology,East,New York,3,1899.66,0.27,218.46
+ORD-10427,2024-09-26,C1123,Storage Box,Office Supplies,West,Los Angeles,3,78.37,0.33,6.27
+ORD-10428,2025-03-28,C1076,Printer,Technology,East,New York,1,291.12,0.03,29.11
+ORD-10429,2024-02-05,C1045,Printer,Technology,West,Denver,6,1743.15,0.08,95.87
+ORD-10430,2024-06-26,C1078,Mouse,Technology,West,San Francisco,7,252.54,0.32,22.73
+ORD-10431,2024-11-27,C1101,Desk,Furniture,South,Dallas,4,1543.50,0.08,115.76
+ORD-10432,2024-08-05,C1174,Phone,Technology,Central,St. Louis,3,572.97,0.65,71.62
+ORD-10433,2024-11-17,C1037,Laptop,Technology,West,San Francisco,6,5498.30,0.27,384.88
+ORD-10434,2024-12-29,C1095,Mouse,Technology,Central,St. Louis,7,427.61,0.06,72.69
+ORD-10435,2024-01-24,C1105,Laptop,Technology,South,Dallas,5,3718.91,0.18,557.84
+ORD-10436,2025-03-31,C1021,chair,Furniture,West,Portland,3,398.27,0.29,-5.97
+ORD-10437,2024-09-08,C1144,Mouse,Technology,East,Boston,7,258.12,0.16,43.88
+ORD-10438,2024-11-12,C1172,Mouse,Technology,West,Seattle,2,104.76,0.16,13.10
+ORD-10439,2024-09-06,C1084,Bookshelf,Furniture,West,Portland,6,942.07,0.36,-32.97
+ORD-10440,2025-04-28,C1175,Binder,Office Supplies,West,San Francisco,3,44.17,0.12,6.40
+ORD-10441,2024-08-09,C1025,Chair,Furniture,West,Denver,5,687.25,0.36,-10.31
+ORD-10442,2024-11-07,C1145,Desk,Furniture,Central,St. Louis,5,1555.48,0.19,116.66
+ORD-10443,2025-03-24,C1104,Storage Box,Office Supplies,Central,Cleveland,2,61.95,0.21,9.91
+ORD-10444,2025-04-14,C1003,Tablet,Technology,South,Atlanta,2,879.71,0.21,123.16
+ORD-10445,2024-06-22,C1168,Tablet,technology,West,San Francisco,1,517.80,0.23,49.19
+ORD-10446,2024-07-11,C1036,Table,Furniture,East,Philadelphia,1,434.61,0.10,23.90
+ORD-10447,2024-08-08,C1064,Chair,Furniture,South,Atlanta,7,"1,070.53",0.16,69.58
+ORD-10448,2024-08-09,C1008,Printer,Technology,Central,Detroit,6,1240.70,0.12,124.07
+ORD-10449,2024-07-17,C1106,Binder,Office Supplies,West,San Francisco,4,51.87,0.19,7.52
+ORD-10450,2025-02-10,C1091,Keyboard,Technology,South,Charlotte,5,357.14,0.10,64.29
+ORD-10451,2025-06-10,C1173,Desk,Furniture,South,Dallas,5,1587.83,0.13,119.09
+ORD-10452,2024-04-18,C1032,Pen Set,OFFICE SUPPLIES,Central,St. Louis,1,12.87,0.02,3.22
+ORD-10453,2024-12-03,C1038,Chair,Furniture,West,Seattle,,139.94,0.38,-2.10
+ORD-10454,2025-01-26,C1042,Paper Ream,Office Supplies,South,Miami,1,31.65,0.12,6.33
+ORD-10455,2024-12-20,C1091,Desk,Furniture,Central,Minneapolis,2,596.27,0.29,23.85
+ORD-10456,2025-01-26,C1060,Table,Furniture,East,Boston,5,2316.59,0.18,127.41
+ORD-10457,2024-02-08,C1097,Bookshelf,Furniture,Central,Detroit,3,593.58,0.21,26.71
+ORD-10458,2024-11-14,C1136,Paper Ream,Office Supplies,Central,Detroit,6,180.44,0.05,36.09
+ORD-10459,2025-04-26,C1030,Storage Box,Office Supplies,East,Boston,6,201.17,0.16,32.19
+ORD-10460,2024-03-16,C1034,Desk,Furniture,West,Portland,1,241.84,0.31,-1.21
+ORD-10461,2024-09-13,C1065,Monitor,Technology,South,Miami,6,1764.76,0.15,229.42
+ORD-10462,2025-03-30,C1146,Laptop,Technology,West,Seattle,5,3423.14,0.13,359.43
+ORD-10463,2024-03-10,C1178,Printer,Technology,West,San Francisco,5,1279.82,0.07,70.39
+ORD-10464,2025-05-11,C1148,Pen Set,Office Supplies,East,Philadelphia,7,69.36,0.28,14.91
+ORD-10465,2024-06-25,C1100,Keyboard,Technology,Central,St. Louis,6,353.80,0.14,63.68
+ORD-10466,2024-10-17,C1118,Binder,Office Supplies,Central,Minneapolis,6,98.66,0.01,18.75
+ORD-10467,2024-05-23,C1114,Phone,Technology,South,Miami,5,3486.21,0.04,557.79
+ORD-10468,2025-01-25,C1111,Cabinet,Furniture,East,Washington,7,2076.83,0.15,114.23
+ORD-10469,2025-02-11,C1178,Binder,Office Supplies,East,Philadelphia,6,62.31,0.26,9.66
+ORD-10470,2025-03-14,C1042,Bookshelf,Furniture,Central,Chicago,1,265.54,0.10,11.95
+ORD-10471,2025-01-16,C1126,Chair, Furniture,East,Baltimore,5,1120.41,0.07,72.83
+ORD-10472,2024-01-27,C1105,Desk,Furniture,South,Miami,6,2093.87,0.30,83.75
+ORD-10473,2025-02-11,C1148,Chair,Furniture,Central,St. Louis,3,452.74,0.23,29.43
+ORD-10474,2024-04-19,C1050,Printer,Technology,West,Seattle,4,894.44,0.29,17.89
+ORD-10475,2024-02-15,C1111,Notebook,Office Supplies,Central,Detroit,3,49.14,0.21,10.81
+ORD-10476,2024-09-07,C1039,Phone,Technology,West,Seattle,5,2701.16,0.13,310.63
+ORD-10477,2024-02-26,C1134,Notebook,Office Supplies,West,Seattle,6,113.75,0.09,19.91
+ORD-10478,2024-07-08,C1025,Printer,Technology,West,Denver,2,345.12,0.31,6.90
+ORD-10479,2024-01-15,C1061,Monitor,Technology,South,Miami,1,343.40,0.02,44.64
+ORD-10480,2024-02-01,C1026,Printer,Technology,East,Boston,2,2443.31,0.03,244.33
+ORD-10481,2024-06-27,C1121,Storage Box,Office Supplies,West,Denver,5,135.04,0.33,10.80
+ORD-10482,2024-11-19,C1032,Mouse,Technology,East,Washington,3,149.79,0.26,20.22
+ORD-10483,2025-06-08,C1079,Keyboard,Technology,South,Charlotte,5,375.68,0.01,67.62
+ORD-10484,2024-05-14,C1059,Binder,Office Supplies,South,Miami,28,477.43,0.04,90.71
+ORD-10485,2024-09-13,C1100,Notebook,Office Supplies,west,Los Angeles,4,62.57,0.29,8.76
+ORD-10486,2024-01-14,C1161,Binder,Office Supplies,West,San Francisco,4,70.26,0.26,7.73
+ORD-10487,2025-06-29,C1035,Chair,Furniture,East,New York,1,142.02,0.22,9.23
+ORD-10488,2024-08-06,C1095,Laptop,Technology,South,Miami,6,4910.02,0.14,736.50
+ORD-10489,2024-11-22,C1065,Laptop,Technology,West,Denver,7,,0.28,425.99
+ORD-10490,2024-07-09,C1100,Keyboard,Technology,Central,Detroit,3,205.50,0.25,36.99
+ORD-10491,2024-05-07,C1140,Binder,Office Supplies,East,Baltimore,5,66.41,0.23,12.62
+ORD-10492,2024-01-24,C1023,Laptop,Technology,Central,Chicago,3,3506.80,0.02,526.02
+ORD-10493,2024-12-21,C1045,Mouse,Technology,West,Portland,7,407.50,0.08,50.94
+ORD-10494,2025-02-03,C1049,Stapler,Office Supplies,West,Denver,6,95.06,0.29,9.51
+ORD-10495,2024-01-30,C1107,Laptop,Technology,Central,Minneapolis,7,4795.28,0.26,551.46
+ORD-10496,2025-06-12,C1081,Bookshelf,Furniture,South,Dallas,4,885.57,0.25,39.85
+ORD-10497,11/21/2024,C1104,Stapler,Office Supplies,West,San Francisco,6,138.41,0.11,18.69
+ORD-10498,2024-02-16,C1057,Binder,Office Supplies,West,San Francisco,1,11.59,0.31,1.27
+ORD-10499,2024-02-19,C1108,Table,Furniture,West,Los Angeles,3,1124.27,0.22,11.24
+ORD-10500,2024-05-19,C1177,Mouse,Technology,West,Denver,6,271.55,0.16,33.94
+ORD-10501,2025-06-12,,Mouse,Technology,East,Boston,4,129.90,0.20,22.08
+ORD-10502,2024-04-06,C1039,Chair,Furniture,Central,Chicago,7,1014.61,0.12,65.95
+ORD-10503,2025-04-24,C1115,Cabinet,Furniture,West,Portland,7,1257.55,0.38,-31.44
+ORD-10504,2024-12-30,C1121,Stapler,Office Supplies,Central,Chicago,6,150.41,0.08,27.07
+ORD-10505,2024-06-20,C1096,Desk,Furniture,South,Atlanta,5,1561.07,0.15,117.08
+ORD-10506,2024-05-21,C1002,Desk,Furniture,South,Dallas,7,1946.04,0.25,145.95
+ORD-10507,2025-03-21,C1175,Paper Ream,Office Supplies,West,Portland,2,47.21,0.08,7.32
+ORD-10508,2025-01-26,C1116,Desk,Furniture,South,Houston,5,"$1,646.29",0.28,$65.85
+ORD-10509,2024-11-13,C1099,Pen Set,Office Supplies,South,Houston,3,37.46,0.20,9.36
+ORD-10510,2024-04-28,C1106,Keyboard,Technology,West,Seattle,3,223.74,0.11,30.20
+ORD-10511,2024-03-31,C1175,Storage Box,Office Supplies,East,Boston,7,178.86,0.25,28.62
+ORD-10512,2024-09-02,C1166,Monitor,Technology,South,Miami,6,1379.11,0.21,179.28
+ORD-10513,2025-04-01,C1120,Desk,Furniture,East,Boston,7,2014.19,0.08,151.06
+ORD-10514,2025-05-12,C1156,Printer,Technology,Central,Detroit,1,291.13,0.03,29.11
+ORD-10515,23-03-2024,C1014,Mouse,Technology,West,Seattle,4,145.40,0.19,18.17
+ORD-10516,2024-09-11,C1080,Laptop,Technology,Central,Detroit,6,5381.43,0.07,807.21
+ORD-10517,2024-08-07,C1119,Bookshelf,Furniture,South,Charlotte,3,619.98,0.13,27.90
+ORD-10518,2024-01-20,C1083,Binder,Office Supplies,West,San Francisco,6,98.12,0.14,14.23
+ORD-10519,2025-03-31,C1115,Desk,Furniture, South ,Houston,2,627.06,0.18,47.03
+ORD-10520,2025-05-05,C1097,Storage Box,Office Supplies,South,Houston,7,189.70,0.15,30.35
+ORD-10521,2025-03-03,C1010,Tablet,Technology,Central,St. Louis,1,562.68,0.04,78.78
+ORD-10522,2024-06-04,C1165,Desk,Furniture,East,Philadelphia,6,1775.00,0.07,133.13
+ORD-10523,2024-09-27,C1073,Desk,Furniture,East,New York,2,504.60,0.21,37.85
+ORD-10524,2024-08-07,C1176,Chair,Furniture,CENTRAL,Chicago,4,704.19,0.11,45.77
+ORD-10525,2024-10-09,C1032,Cabinet,Furniture,West,Seattle,5,1482.66,0.13,14.83
+ORD-10526,2024-06-03,C1015,Storage Box,Office Supplies,West,Seattle,4,115.77,0.26,9.26
+ORD-10527,2024-08-16,C1125,Chair,Furniture,Central,Cleveland,4,694.16,0.19,45.12
+ORD-10528,2025-02-06,C1106,Paper Ream,Office Supplies,South,Dallas,2,36.95,0.20,7.39
+ORD-10529,2024-07-29,C1058,Storage Box,Office Supplies,East,Baltimore,1,30.97,0.12,4.96
+ORD-10530,2025-04-24,C1103,Tablet,Technology,South,Miami,6,2525.79,0.23,353.61
+ORD-10531,2025-04-14,C1085,Storage Box,Office Supplies,East,Philadelphia,7,243.09,0.07,38.89
+ORD-10532,2025-04-01,C1150,Paper Ream,Office Supplies,South,Dallas,1,22.20,0.13,4.44
+ORD-10533,2024-11-15,C1019,Chair,Furniture,Central,Detroit,7,1033.26,0.30,31.00
+ORD-10534,2024-10-10,C1121,Bookshelf,furniture,West,Portland,6,1138.57,0.36,-39.85
+ORD-10535,2024-11-16,C1031,Bookshelf,Furniture,East,Boston,3,636.36,0.25,28.64
+ORD-10536,2025-01-15,C1129,Table,Furniture,East,Baltimore,6,2790.67,0.14,153.49
+ORD-10537,2025-01-12,C1014,Paper Ream,Office Supplies,Central,Minneapolis,7,232.66,0.03,46.53
+ORD-10538,2025-02-05,C1167,Paper Ream,Office Supplies,Central,Chicago,3,61.17,0.11,12.23
+ORD-10539,2024-02-08,C1130,Desk,Furniture,West,Portland,2,606.87,0.25,18.21
+ORD-10540,2025-04-30,C1003,Desk,Furniture,West,Portland,4,1397.27,0.11,41.92
+ORD-10541,2025-03-05,C1031,Monitor,Technology,West,San Francisco,7,1594.38,0.31,79.72
+ORD-10542,2024-02-25,C1100,Stapler,Office Supplies,South,Dallas,1,17.27,0.24,3.11
+ORD-10543,2024-10-15,C1120,Chair,Furniture,West,,3,407.59,0.24,8.15
+ORD-10544,2025-03-08,C1179,Pen Set,Office Supplies,South,Charlotte,5,60.40,0.03,15.10
+ORD-10545,2025-01-18,C1071,table,Furniture,South,Atlanta,4,1394.16,0.28,27.88
+ORD-10546,2024-11-29,C1110,Cabinet,Furniture,West,Los Angeles,5,1678.75,0.29,-41.97
+ORD-10547,2025-02-12,C1064,Monitor,Technology,Central,St. Louis,2,450.87,0.20,58.61
+ORD-10548,2025-05-26,C1019,Paper Ream,Office Supplies,West,Los Angeles,2,41.02,16%,6.36
+ORD-10549,2025-03-22,C1027,Table,Furniture,West,Los Angeles,1,263.21,0.33,-6.58
+ORD-10550,2024-05-11,C1158,Monitor,Technology,West,Portland,3,924.87,0.20,78.61
+ORD-10551,2024-06-20,C1093,Stapler,Office Supplies,South,Miami,7,128.71,0.12,23.17
+ORD-10552,2025-02-14,C1014,Storage Box,Office Supplies,South,Charlotte,7,197.19,0.27,24.65
+ORD-10553,2024-10-18,C1131,Bookshelf,Furniture,South,Houston,1,164.51,0.25,7.40
+ORD-10554,2024-07-20,C1045,Bookshelf,Furniture,West,Denver,5,973.15,0.34,-34.06
+ORD-10555,2024-02-25,C1065,Mouse,Technology,East,Washington,1,27.81,0.28,3.75
+ORD-10556,2025-01-10,C1082,Paper Ream,Office Supplies,South,Charlotte,5,115.52,0.14,
+ORD-10557,2025-05-13,C1169,Binder,Office Supplies,West,Denver,3,39.72,0.07,5.76
+ORD-10558,2024-02-23,C1056,Phone,Technology,Central,Minneapolis,6,2794.88,0.14,447.18
+ORD-10559,2024-01-08,C1147,Tablet,Technology,West,Portland,6,4181.21,0.16,397.22
+ORD-10560,2024-01-24,C1154,Printer,Technology,Central,Minneapolis,5,1810.14,0.05,181.01
+ORD-10561,2024-10-26,C1064,Mouse,Technology,South,Miami,1,29.83,0.26,4.03
+ORD-10562,2024-05-25,C1141,Chair,Furniture,South,Charlotte,6,1014.71,0.15,65.96
+ORD-10563,2025-06-17,C1097,Chair,Furniture,South,Miami,7,800.63,0.27,24.02
+ORD-10564,2025-01-05,C1139,Mouse,Technology,East,Philadelphia,7,347.01,0.07,58.99
+ORD-10565,2024-10-29,C1047,Mouse,TECHNOLOGY,South,Dallas,3,122.34,0.04,20.80
+ORD-10566,2025-04-06,C1057,Stapler,Office Supplies,West,Los Angeles,2,31.80,0.25,4.29
+ORD-10567,2024-07-05,C1135,Monitor,Technology,West,Portland,2,556.32,0.22,47.29
+ORD-10568,09/30/2024,C1040,Table,Furniture,South,Miami,6,1527.53,0.31,30.55
+ORD-10569,2025-02-18,C1146,Storage Box,Office Supplies,Central,Chicago,3,76.55,0.21,12.25
+ORD-10570,2025-05-04,C1032,Table,Furniture,South,Houston,4,1580.55,0.19,86.93
+ORD-10571,2024-03-10,C1113,Storage Box,Office Supplies,East,New York,7,250.83,0.11,40.13
+ORD-10572,2025-06-06,C1057,Desk,Furniture,Central,Minneapolis,6,1754.41,0.09,131.58
+ORD-10573,2024-02-09,C1100,Paper Ream,Office Supplies,East,New York,4,79.82,0.26,13.17
+ORD-10574,2024-01-04,C1149,Cabinet,Furniture,Central,Detroit,5,1492.43,0.20,82.08
+ORD-10575,2025-05-19,C1049,Desk,Furniture,West,San Francisco,1,230.11,0.35,-1.15
+ORD-10576,2024-11-01,C1038,Pen Set,Office Supplies,South,Atlanta,3,15.01,0.65,3.23
+ORD-10577,2025-02-23,C1084,Stapler,Office Supplies,South,Charlotte,3,50.78,0.16,9.14
+ORD-10578,2024-11-16,C1039,Laptop,Technology,South,Atlanta,3,3123.90,0.09,468.58
+ORD-10579,2024-10-03,C1035,Tablet,Technology,East,Baltimore,2,1104.61,0.09,154.65
+ORD-10580,2024-04-12,C1057,Pen Set,Office Supplies,Central,Chicago,7,86.50,0.05,21.63
+ORD-10581,2024-09-28,C1165,Keyboard,Technology,South,Dallas,4,304.23,0.12,54.76
+ORD-10582,2025-04-13,C1146,Laptop,Technology,central,Chicago,2,1880.05,0.04,282.01
+ORD-10583,2024-04-18,C1091,Paper Ream,Office Supplies,West,San Francisco,3,61.56,0.23,9.54
+ORD-10584,2024-12-23,C1165,Monitor,Technology,West,Portland,7,2380.26,0.20,202.32
+ORD-10585,2024-12-31,C1113,Paper Ream,Office Supplies,East,Boston,6,122.83,0.26,20.27
+ORD-10586,2024-10-28,C1113,Notebook,Office Supplies,South,Miami,6,113.57,0.01,24.98
+ORD-10587,2024-02-19,C1056,Table,Furniture,Central,Minneapolis,5,1701.59,0.19,93.59
+ORD-10588,2024-09-04,C1023,Pen Set,Office Supplies,South,Miami,3,25.10,0.22,6.27
+ORD-10589,2025-02-26,C1179,Chair,Furniture,Central,Cleveland,7,930.03,0.18,60.45
+ORD-10590,2024-09-22,C1115,Monitor,Technology,Central,Minneapolis,4,1145.83,0.10,148.96
+ORD-10591,2024-08-18,C1029,Storage Box,Office Supplies,West,Seattle,7,272.73,0.09,31.36
+ORD-10592,2024-01-07,C1090,Pen Set,Office Supplies,South,Charlotte,1,13.44,0.07,3.36
+ORD-10593,2024-03-17,C1106,Keyboard,Technology,East,Baltimore,7,419.91,0.19,75.58
+ORD-10594,2024-06-21,C1001,Cabinet,Furniture,South,Charlotte,4,1142.13,0.20,62.82
+ORD-10595,2025-04-25,C1029,Tablet,Technology,South,Dallas,1,566.46,0.10,79.30
+ORD-10596,2025-01-09,C1088,Desk,Furniture,East,Washington,1,397.31,0.20,29.80
+ORD-10597,2024-12-27,C1177,Binder,Office Supplies,South,Dallas,1,16.78,0.02,3.19
+ORD-10598,2024-05-22,C1140,Stapler,Office Supplies,Central,Chicago,4,69.85,0.16,12.57
+ORD-10599,2024-09-12,C1086,Chair,Furniture,West,Portland,2,355.52,0.20,7.11
+ORD-10600,2025-03-21,C1023,Desk,Furniture,South,Miami,5,1173.27,0.31,46.93
+ORD-10601,2025-01-13,C1068,Bookshelf,Furniture,East,Baltimore,3,845.12,0.09,38.03
+ORD-10602,2024-01-14,C1001,Chair,Furniture,Central,Detroit,1,173.44,0.20,11.27
+ORD-10603,2024-07-27,C1155,Monitor,Technology,East,New York,2,577.74,0.19,75.11
+ORD-10604,2024-06-08,C1178,Table,Furniture,East,Boston,,328.09,0.20,18.05
+ORD-10605,2024-01-02,C1044,Storage Box,Office Supplies,West,Los Angeles,49,1734.26,0.31,138.74
+ORD-10606,2024-04-18,C1001,Binder,Office Supplies,West,Denver,5,79.97,0.14,11.60
+ORD-10607,2025-04-13,C1058,Mouse,Technology,West,San Francisco,5,152.10,0.27,13.69
+ORD-10608,2025-02-22,C1108,Table,Furniture,Central,Cleveland,2,569.58,0.30,11.39
+ORD-10609,2024-11-02,C1080,Laptop,Technology,West,Los Angeles,3,2475.55,0.29,173.29
+ORD-10610,2024-03-04,C1022,Monitor,Technology,Central,Chicago,2,493.53,0.26,46.89
+ORD-10611,2025-06-04,C1168,Stapler,Office Supplies,West,Seattle,7,155.66,0.19,21.01
+ORD-10612,2024-06-11,C1129,Bookshelf,Furniture,Central,Minneapolis,3,755.93,0.05,34.02
+ORD-10613,2024-07-29,C1078,Keyboard,Technology,West,Seattle,4,326.19,0.12,44.04
+ORD-10614,2025-03-13,C1089,Binder,Office Supplies,West,Portland,7,85.49,0.30,9.40
+ORD-10615,2024-01-05,C1060,Chair,Furniture,West,Seattle,4,899.72,0.22,17.99
+ORD-10616,2025-05-26,C1156,Mouse,Technology,Central,Minneapolis,6,260.21,0.08,44.24
+ORD-10617,2024-11-20,C1069,Laptop,Technology,Central,St. Louis,1,894.28,0.18,134.14
+ORD-10618,27-02-2024,C1064,Paper Ream,Office Supplies,South,Dallas,3,73.70,0.01,14.74
+ORD-10619,2024-06-27,C1036,Mouse,Technology,West,San Francisco,6,275.42,0.12,34.43
+ORD-10620,2024-10-31,C1160,Storage Box,Office Supplies,South,Houston,4,107.96,0.23,17.27
+ORD-10621,2024-10-08,C1157,Desk,Furniture,South,Houston,7,1901.21,0.25,142.59
+ORD-10622,2024-06-17,C1070,Desk,Furniture,West,Denver,2,568.83,0.24,17.06
+ORD-10623,2025-01-08,C1113,Pen Set,office supplies,West,Los Angeles,6,101.55,0.12,20.82
+ORD-10624,2024-03-21,C1169,Mouse,Technology,East,Washington,5,219.47,0.13,37.31
+ORD-10625,2024-08-13,C1082,Cabinet,Furniture,South,Houston,5,1394.80,0.16,76.71
+ORD-10626,2024-08-03,C1151,Notebook,Office Supplies,Central,Detroit,5,65.43,0.25,14.40
+ORD-10627,2024-08-24,C1038,Stapler,Office Supplies,West,Denver,1,16.35,0.24,2.21
+ORD-10628,2024-06-21,C1131,Cabinet, Furniture,South,Miami,4,926.77,0.19,50.97
+ORD-10629,2024-01-08,C1117,Desk,Furniture,West,Denver,2,692.49,0.26,-3.46
+ORD-10630,2024-04-05,C1123,Storage Box,Office Supplies,Central,Detroit,4,114.95,0.23,18.39
+ORD-10631,2024-10-20,C1101,Notebook,Office Supplies,West,Los Angeles,2,25.66,0.30,3.59
+ORD-10632,2025-06-15,C1061,Binder,Office Supplies,Central,Chicago,6,80.09,0.15,15.22
+ORD-10633,2024-12-11,C1127,Cabinet,Furniture,West,San Francisco,4,1373.40,0.28,-34.33
+ORD-10634,2024-12-22,C1053,Storage Box,Office Supplies,West,San Francisco,7,237.39,0.30,18.99
+ORD-10635,2025-01-30,C1012,Chair,Furniture,Central,Cleveland,1,$164.64,0.28,$4.94
+ORD-10636,2024-05-30,C1106,Phone,Technology,West,Denver,2,1192.37,0.17,137.12
+ORD-10637,2025-01-29,C1149,Monitor,Technology,Central,Chicago,3,1028.71,0.02,133.73
+ORD-10638,2025-03-22,C1054,Binder,Office Supplies,East,Baltimore,7,75.17,0.25,14.28
+ORD-10639,05/13/2024,C1156,Desk,Furniture,East,Boston,2,615.73,0.11,46.18
+ORD-10640,2025-02-08,C1115,Stapler,Office Supplies,West,Denver,4,387.16,0.23,52.27
+ORD-10641,2024-03-08,C1054,Storage Box,Office Supplies,East,Boston,7,187.87,0.24,30.06
+ORD-10642,2024-08-07,C1144,Cabinet,Furniture,South,Dallas,3,683.54,0.21,37.59
+ORD-10643,2024-03-14,C1047,Pen Set,Office Supplies,East,New York,1,10.63,0.23,2.66
+ORD-10644,2025-03-26,C1127,Pen Set,Office Supplies,South,Houston,1,10.63,0.19,2.66
+ORD-10645,2024-01-15,C1172,Binder,Office Supplies,Central,Cleveland,6,78.49,0.26,12.17
+ORD-10646,2025-01-03,C1056,Tablet,Technology,East,Boston,6,3880.11,0.04,543.22
+ORD-10647,2024-09-16,C1061,Binder,Office Supplies,East,Philadelphia,7,73.07,0.21,13.88
+ORD-10648,2025-06-05,C1090,Chair,Furniture,East,New York,7,905.97,0.20,58.89
+ORD-10649,2024-01-29,C1077,Paper Ream,Office Supplies,East,Baltimore,1,27.26,0.23,5.45
+ORD-10650,2024-12-15,C1062,Storage Box,Office Supplies,Central,Minneapolis,2,70.82,0.18,11.33
+ORD-10023,2024-01-10,C1140,Tablet,Technology,East,Washington,2,980.70,0.23,137.30
+ORD-10119,2024-08-31,C1019,Storage Box,Office Supplies,West,Seattle,5,148.69,0.24,17.10
+ORD-10377,2024-09-18,C1171,Stapler,Office Supplies,South,Houston,5,93.81,0.03,16.89
